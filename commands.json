@@ -93,7 +93,7 @@
      "name": "!john",
      "aliases": [],
      "usage": "!john",
-     "description": "losuje, jakim Johnem dzisiaj jesteś (z szansą na rzadkiego Johna).",
+     "description": "losuje, jakim Johnem dzisiaj jesteś.",
      "platforms": [
       "twitch",
       "youtube"
