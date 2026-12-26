@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-26",
  "categories": [
   {
    "name": "Czat",
@@ -167,7 +167,7 @@
       "!dołącz"
      ],
      "usage": "!join",
-     "description": "zgłaszasz się do trwającego giveawaya.",
+     "description": "dołączasz do trwającego giveawaya.",
      "platforms": [
       "twitch",
       "youtube"
@@ -405,7 +405,7 @@
       "!odblokowane"
      ],
      "usage": "!unlocked",
-     "description": "komendy z Twojej rangi.",
+     "description": "komendy odblokowane z Twojej rangi i prestiżu.",
      "platforms": [
       "twitch",
       "youtube"
@@ -450,7 +450,7 @@
   },
   {
    "name": "Rangi",
-   "blurb": "Komendy za rangę i prestiż, też dla postaci RPG",
+   "blurb": "Komendy za rangę i prestiż",
    "commands": [
     {
      "name": "!debil",
@@ -510,7 +510,7 @@
      "name": "!trawa",
      "aliases": [],
      "usage": "!trawa",
-     "description": "[Ranga Gigachad] zobacz, co trawa o Tobie sądzi.",
+     "description": "[Ranga Gigachad] sprawdź, co trawa o Tobie myśli.",
      "platforms": [
       "twitch",
       "youtube"
@@ -616,7 +616,7 @@
       "!spin"
      ],
      "usage": "!koło",
-     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 000-10 000 golda i EXP, nagroda z puli, 67, nic albo timeout.",
+     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 500-3 500 golda i EXP, nagroda z puli, 67, zwrot, nic albo timeout.",
      "platforms": [
       "twitch",
       "youtube"
@@ -870,7 +870,7 @@
   },
   {
    "name": "Info",
-   "blurb": "Linki, statystyki i jak działają nagrody",
+   "blurb": "Linki, statystyki i info o nagrodach",
    "commands": [
     {
      "name": "!chat",
@@ -963,7 +963,7 @@
      "name": "!napis",
      "aliases": [],
      "usage": "!napis",
-     "description": "jak działa nagroda „Napis”: tekst na dole ekranu przez 15 s.",
+     "description": "nagroda za punkty: wrzuca Twój tekst na dół ekranu na 15 s.",
      "platforms": [
       "twitch"
      ],
