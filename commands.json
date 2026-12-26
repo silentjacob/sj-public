@@ -90,25 +90,10 @@
      "requirement": null
     },
     {
-     "name": "!gigachad",
+     "name": "!john",
      "aliases": [],
-     "usage": "!gigachad",
-     "description": "Twoja emotka gigachada.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 5,
-     "globalCooldown": 0,
-     "requirement": null
-    },
-    {
-     "name": "!kot",
-     "aliases": [
-      "!cat"
-     ],
-     "usage": "!kot",
-     "description": "Twoja emotka kota.",
+     "usage": "!john",
+     "description": "losuje, jakim Johnem dzisiaj jesteś (z szansą na rzadkiego Johna).",
      "platforms": [
       "twitch",
       "youtube"
