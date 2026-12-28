@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "categories": [
   {
    "name": "Czat",
@@ -545,8 +545,8 @@
       "twitch",
       "youtube"
      ],
-     "cooldown": 60,
-     "globalCooldown": 5,
+     "cooldown": 45,
+     "globalCooldown": 2,
      "requirement": "Ranga Szef"
     },
     {
