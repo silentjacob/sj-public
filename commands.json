@@ -663,8 +663,8 @@
      "aliases": [
       "!stworz"
      ],
-     "usage": "!stwórz [1-4 albo random]",
-     "description": "tworzysz postać: 1 Wojownik (bije mocniej), 2 Łucznik (więcej krytyków), 3 Mag (podpala), 4 Kleryk (osłabia bossa wszystkim). random = losowa.",
+     "usage": "!stwórz [1-4]",
+     "description": "tworzysz postać: 1 Wojownik, 2 Łucznik, 3 Mag, 4 Kleryk.",
      "platforms": [
       "twitch",
       "youtube"
