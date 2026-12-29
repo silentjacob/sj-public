@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "categories": [
   {
    "name": "Czat",
@@ -205,7 +205,7 @@
       "!roulette"
      ],
      "usage": "!ruletka <zakład> <kwota>",
-     "description": "czerwone, czarne, parzyste, nieparzyste ×2 albo liczba 0-36 ×36; przy 0 kolor i parzystość przegrywają.",
+     "description": "czerwone, czarne, parzyste, nieparzyste ×2 albo liczba 0-36 ×18; przy 0 kolor i parzystość przegrywają.",
      "platforms": [
       "twitch",
       "youtube"
@@ -222,7 +222,7 @@
       "!automat"
      ],
      "usage": "!slots <kwota>",
-     "description": "automat: para albo trzy takie same wygrywają, 7️⃣7️⃣7️⃣ ×50.",
+     "description": "automat: para albo trzy takie same wygrywają, 7️⃣7️⃣7️⃣ ×15.",
      "platforms": [
       "twitch",
       "youtube"
