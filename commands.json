@@ -205,7 +205,7 @@
       "!roulette"
      ],
      "usage": "!ruletka <zakład> <kwota>",
-     "description": "czerwone, czarne, parzyste, nieparzyste ×2 albo liczba 0-36 ×18; przy 0 kolor i parzystość przegrywają.",
+     "description": "czerwone, czarne, parzyste, nieparzyste, niskie (1-18), wysokie (19-36) ×2 albo liczba 0-36 ×18; przy 0 przegrywają zakłady ×2.",
      "platforms": [
       "twitch",
       "youtube"
@@ -482,7 +482,7 @@
       "!ekspedycja"
      ],
      "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !klasa), wracasz sam z nagrodą. Ranny też rusza (wyprawa dłuższa o czas rany), w trakcie rajdu nie. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !stwórz), wracasz sam z nagrodą. Ranny też rusza (wyprawa dłuższa o czas rany), w trakcie rajdu nie. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
      "platforms": [
       "twitch",
       "youtube"
@@ -585,7 +585,7 @@
       "!orkbić"
      ],
      "usage": "!orkbic",
-     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !klasa). Wygrana: gold, EXP i PD. Porażka: +1 PD i opatrywanie ran (walczysz dalej, ale trudniej; kolejna porażka je wydłuża).",
+     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !stwórz). Wygrana: gold, EXP i PD. Porażka: +1 PD i opatrywanie ran (walczysz dalej, ale trudniej; kolejna porażka je wydłuża).",
      "platforms": [
       "twitch",
       "youtube"
@@ -659,11 +659,11 @@
    "blurb": "Postać, klasa, respec i rajd na bossa",
    "commands": [
     {
-     "name": "!klasa",
+     "name": "!stwórz",
      "aliases": [
-      "!class"
+      "!stworz"
      ],
-     "usage": "!klasa [1-4 albo random]",
+     "usage": "!stwórz [1-4 albo random]",
      "description": "tworzysz postać: 1 Wojownik (bije mocniej), 2 Łucznik (więcej krytyków), 3 Mag (podpala), 4 Kleryk (osłabia bossa wszystkim). random = losowa.",
      "platforms": [
       "twitch",
