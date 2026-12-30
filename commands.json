@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "categories": [
   {
    "name": "Czat",
@@ -329,19 +329,6 @@
    "blurb": "Gold, EXP, profil, awans i rankingi",
    "commands": [
     {
-     "name": "!daily",
-     "aliases": [],
-     "usage": "!daily",
-     "description": "bonus raz na stream; seria kolejnych streamów daje więcej.",
-     "platforms": [
-      "twitch",
-      "youtube"
-     ],
-     "cooldown": 10,
-     "globalCooldown": 0,
-     "requirement": null
-    },
-    {
      "name": "!profil",
      "aliases": [],
      "usage": "!profil [opcjonalnie: nick]",
@@ -601,7 +588,7 @@
       "!spin"
      ],
      "usage": "!koło",
-     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 250-3 500 golda i EXP, nagroda z puli, 67, zwrot, nic albo timeout.",
+     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 250-3 500 golda (rzadko 15 000g i 350 EXP), nagroda z puli, 67, zwrot, nic albo timeout.",
      "platforms": [
       "twitch",
       "youtube"
