@@ -588,7 +588,7 @@
       "!spin"
      ],
      "usage": "!koło",
-     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 250-3 500 golda (rzadko 15 000g i 350 EXP), nagroda z puli, 67, zwrot, nic albo timeout.",
+     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 250-3 500 golda (rzadko 15 000g), nagroda z puli, 67, zwrot, nic albo timeout.",
      "platforms": [
       "twitch",
       "youtube"
@@ -645,6 +645,19 @@
    "name": "RPG",
    "blurb": "Postać, klasa, respec i rajd na bossa",
    "commands": [
+    {
+     "name": "!rpg",
+     "aliases": [],
+     "usage": "!rpg",
+     "description": "komendy systemu RPG na czacie. Zasady jednej komendy: !stwórz info, !wyprawa info itd.",
+     "platforms": [
+      "twitch",
+      "youtube"
+     ],
+     "cooldown": 5,
+     "globalCooldown": 0,
+     "requirement": null
+    },
     {
      "name": "!stwórz",
      "aliases": [
