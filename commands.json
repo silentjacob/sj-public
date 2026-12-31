@@ -511,7 +511,7 @@
       "!steal"
      ],
      "usage": "!napad @nick",
-     "description": "[Ranga Szef] kradniesz 10% golda albo dostajesz timeout.",
+     "description": "[Ranga Szef] kradniesz 5-10% golda albo dostajesz timeout.",
      "platforms": [
       "twitch",
       "youtube"
