@@ -409,7 +409,7 @@
       "!leaderboard"
      ],
      "usage": "!top <kategoria>",
-     "description": "TOP 5 i Twoje miejsce • gold, czas, kasyno, kolo, seria, pvp, wiadomosci, wyprawy, donate, bits, ban, nagrody.",
+     "description": "TOP 5 i Twoje miejsce • gold, czas, kasyno, kolo, seria, pvp, wiadomosci, wyprawy, rpg, donate, bits, ban, nagrody.",
      "platforms": [
       "twitch",
       "youtube"
@@ -679,7 +679,7 @@
       "!postac"
      ],
      "usage": "!postać",
-     "description": "Twoja postać: klasa, poziom, PD i statystyki.",
+     "description": "Twoja postać: klasa, poziom (do 100), PD, Paragon i statystyki.",
      "platforms": [
       "twitch",
       "youtube"
@@ -694,7 +694,7 @@
       "!odnowa"
      ],
      "usage": "!respec",
-     "description": "porzucasz klasę • od poz. 5 bonus golda i EXP za porzucony poziom • raz na 7 dni, nie w trakcie wyprawy ani rajdu.",
+     "description": "porzucasz klasę i wybierasz nową (!stwórz) • poziom, PD i Paragon zostają • darmowy, co 7 dni (krócej na Paragonie), poza wyprawą i rajdem.",
      "platforms": [
       "twitch",
       "youtube"
@@ -709,7 +709,7 @@
       "!atk"
      ],
      "usage": "!atak",
-     "description": "rajd na bossa (RPG) • wpisz raz, postać dalej bije sama (z raną wolniej) • każda klasa ma swój efekt • wygrana: gold i EXP, porażka bez kary.",
+     "description": "rajd na bossa (RPG) • wpisz raz, postać dalej bije sama (z raną wolniej) • każda klasa ma swój efekt • wygrana: gold, EXP i PD, porażka bez kary.",
      "platforms": [
       "twitch",
       "youtube"
