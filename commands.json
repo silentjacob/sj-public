@@ -588,7 +588,7 @@
       "!spin"
      ],
      "usage": "!koło",
-     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 250-3 500 golda (rzadko 15 000g), nagroda z puli, 67, zwrot, nic albo timeout.",
+     "description": "[Prestiż 2] koło fortuny za 500 golda, raz na 60 s (wspólnie ze skrzynką). Do wygrania 1 250-3 500 golda (rzadko 15 000g), nagroda z puli, 67, zwrot, nic, timeout albo strata 100-1 000g.",
      "platforms": [
       "twitch",
       "youtube"
