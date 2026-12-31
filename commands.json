@@ -469,7 +469,7 @@
       "!ekspedycja"
      ],
      "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !stwórz), postać wraca sama z nagrodą. Z raną też rusza (wyprawa dłuższa o czas rany), w trakcie rajdu nie. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !stwórz), postać wraca sama z nagrodą • !wyprawa zakończ: wcześniejszy powrót, mniej golda, EXP i PD.",
      "platforms": [
       "twitch",
       "youtube"
@@ -572,7 +572,7 @@
       "!orkbić"
      ],
      "usage": "!orkbic",
-     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !stwórz). Wygrana: gold, EXP i PD. Porażka: +1 PD i opatrywanie ran (walczysz dalej, ale trudniej; kolejna porażka je wydłuża).",
+     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !stwórz) • wygrana: gold, EXP i PD • porażka: +1 PD i rana.",
      "platforms": [
       "twitch",
       "youtube"
@@ -919,7 +919,8 @@
     {
      "name": "!donate",
      "aliases": [
-      "!tip"
+      "!tip",
+      "!donejt"
      ],
      "usage": "!donate",
      "description": "wsparcie na Tipply.",
