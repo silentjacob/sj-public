@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "categories": [
   {
    "name": "Czat",
@@ -190,7 +190,7 @@
       "!coin"
      ],
      "usage": "!flip [opcjonalnie: o|r] <kwota>",
-     "description": "orzeł albo reszka, wygrana ×2. Kwota: 500, 2k, 50%, all.",
+     "description": "orzeł albo reszka • wygrana ×2 • kwota: 500, 2k, 50%, all.",
      "platforms": [
       "twitch",
       "youtube"
@@ -205,7 +205,7 @@
       "!roulette"
      ],
      "usage": "!ruletka <zakład> <kwota>",
-     "description": "czerwone, czarne, parzyste, nieparzyste, niskie (1-18), wysokie (19-36) ×2 albo liczba 0-36 ×18; przy 0 przegrywają zakłady ×2.",
+     "description": "czerwone/czarne/parzyste/nieparzyste/niskie (1-18)/wysokie (19-36) ×2 • liczba 0-36 ×18 • przy 0 przegrywają zakłady ×2.",
      "platforms": [
       "twitch",
       "youtube"
@@ -222,7 +222,7 @@
       "!automat"
      ],
      "usage": "!slots <kwota>",
-     "description": "automat: para albo trzy takie same wygrywają, 7️⃣7️⃣7️⃣ ×15.",
+     "description": "automat • para albo trzy takie same wygrywają • 7️⃣7️⃣7️⃣ ×15.",
      "platforms": [
       "twitch",
       "youtube"
@@ -238,7 +238,7 @@
       "!oczko"
      ],
      "usage": "!blackjack <kwota>",
-     "description": "partia blackjacka, potem !dobierz, !pas albo !poddaj. 5 min bez ruchu = poddanie.",
+     "description": "partia blackjacka • potem !dobierz, !pas albo !poddaj • 5 min bez ruchu = poddanie.",
      "platforms": [
       "twitch",
       "youtube"
@@ -298,7 +298,7 @@
       "!gamba"
      ],
      "usage": "!gamble <kwota>",
-     "description": "ukryty rzut kością, wygrana od ×1,5 do ×2,5. Kwota: 500, 2k, 50%, all.",
+     "description": "ukryty rzut kością • wygrana ×1,5 do ×2,5 • kwota: 500, 2k, 50%, all.",
      "platforms": [
       "twitch",
       "youtube"
@@ -331,8 +331,8 @@
     {
      "name": "!profil",
      "aliases": [],
-     "usage": "!profil [opcjonalnie: nick]",
-     "description": "ranga, gold, EXP i mnożniki. !profil staż: czas, seria, wiadomości. !profil top: Twoje najlepsze miejsca.",
+     "usage": "!profil [nick]",
+     "description": "ranga, gold, EXP i mnożniki • !profil staż: czas, seria, wiadomości • !profil top: najlepsze miejsca.",
      "platforms": [
       "twitch",
       "youtube"
@@ -393,7 +393,7 @@
       "!give"
      ],
      "usage": "!przelew @nick [kwota]",
-     "description": "przelewasz gold, najmniej 100. Im większa kwota, tym większy podatek.",
+     "description": "przelewasz gold (min. 100) • im większa kwota, tym większy podatek.",
      "platforms": [
       "twitch",
       "youtube"
@@ -409,7 +409,7 @@
       "!leaderboard"
      ],
      "usage": "!top <kategoria>",
-     "description": "TOP 5 i Twoje miejsce: gold, czas, kasyno, kolo, seria, pvp, wiadomosci, wyprawy, donate, bits, ban, nagrody.",
+     "description": "TOP 5 i Twoje miejsce • gold, czas, kasyno, kolo, seria, pvp, wiadomosci, wyprawy, donate, bits, ban, nagrody.",
      "platforms": [
       "twitch",
       "youtube"
@@ -469,7 +469,7 @@
       "!ekspedycja"
      ],
      "usage": "!wyprawa",
-     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !stwórz), wracasz sam z nagrodą. Ranny też rusza (wyprawa dłuższa o czas rany), w trakcie rajdu nie. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
+     "description": "[Ranga Sigma] wyprawa postaci RPG (wymaga klasy: !stwórz), postać wraca sama z nagrodą. Z raną też rusza (wyprawa dłuższa o czas rany), w trakcie rajdu nie. !wyprawa zakończ: wcześniejszy powrót, mniejsza nagroda.",
      "platforms": [
       "twitch",
       "youtube"
@@ -526,8 +526,8 @@
       "!duel",
       "!pojedynek"
      ],
-     "usage": "!pvp @nick [opcjonalnie: kwota]",
-     "description": "[Ranga Szef] pojedynek o gold, obie strony z postacią RPG. Przyjęcie: !pvp accept [opcjonalnie: nick].",
+     "usage": "!pvp @nick [kwota]",
+     "description": "[Ranga Szef] pojedynek o gold (obie strony z postacią RPG) • przyjęcie: !pvp accept [nick].",
      "platforms": [
       "twitch",
       "youtube"
@@ -557,7 +557,7 @@
       "!prestiz"
      ],
      "usage": "!prestiż",
-     "description": "[Ranga Alfa i Omega] zeruje gold, EXP i rangę; na stałe dostajesz komendy wszystkich rang i bonusy.",
+     "description": "[Ranga Alfa i Omega] zeruje gold, EXP i rangę • na stałe daje komendy wszystkich rang i bonusy.",
      "platforms": [
       "twitch",
       "youtube"
@@ -694,7 +694,7 @@
       "!odnowa"
      ],
      "usage": "!respec",
-     "description": "od razu porzucasz klasę; od poz. 5 dostajesz gold i EXP za porzucony poziom; raz na 7 dni, nie w trakcie wyprawy ani rajdu.",
+     "description": "porzucasz klasę • od poz. 5 bonus golda i EXP za porzucony poziom • raz na 7 dni, nie w trakcie wyprawy ani rajdu.",
      "platforms": [
       "twitch",
       "youtube"
@@ -709,7 +709,7 @@
       "!atk"
      ],
      "usage": "!atak",
-     "description": "rajd na bossa dla postaci RPG: wpisz raz, dalej bijesz sam (szybciej z poziomem, ranny wolniej), każda klasa ma swój efekt. Wygrana: gold i EXP. Porażka: bez kary.",
+     "description": "rajd na bossa (RPG) • wpisz raz, postać dalej bije sama (z raną wolniej) • każda klasa ma swój efekt • wygrana: gold i EXP, porażka bez kary.",
      "platforms": [
       "twitch",
       "youtube"
@@ -730,7 +730,7 @@
       "!songrequest"
      ],
      "usage": "!sr <link>",
-     "description": "dodajesz utwór do kolejki. Utwór do 15 min, najwyżej 25 utworów na 30 min.",
+     "description": "dodajesz utwór do kolejki • maks. 15 min • do 25 utworów na 30 min.",
      "platforms": [
       "twitch"
      ],
@@ -948,7 +948,7 @@
      "name": "!napis",
      "aliases": [],
      "usage": "!napis",
-     "description": "nagroda za punkty: wrzuca Twój tekst na dół ekranu na 15 s.",
+     "description": "nagroda za energole • wrzuca Twój tekst na dół ekranu na 15 s.",
      "platforms": [
       "twitch"
      ],
