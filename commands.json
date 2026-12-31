@@ -572,7 +572,7 @@
       "!orkbić"
      ],
      "usage": "!orkbic",
-     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !stwórz) • wygrana: gold, EXP i PD • porażka: +1 PD i rana.",
+     "description": "[Prestiż 1] walka postaci RPG z losowym potworem (wymaga klasy: !stwórz) • wygrana: gold, EXP i PD • porażka: rana.",
      "platforms": [
       "twitch",
       "youtube"
